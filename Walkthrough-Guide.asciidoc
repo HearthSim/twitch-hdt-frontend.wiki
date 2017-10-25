@@ -7,7 +7,7 @@ This extension provides functionality for streamers playing Hearthstone to enhan
 
 The setup prompts the user to download Hearthstone Deck Tracker and follow a setup procedure to connect the downloaded app with the Extension Backend Service (EBS). Furthermore they may configure the on-stream overlay.
 
-Once a game is running, the extension listens for PubSub messages from the EBS. These are then used to render the aforementioned overlay and decklist over the stream. The deck list can be hidden by clicking "X" in the top right.
+Once a game is running, the extension listens for PubSub messages from the EBS. These are then used to render the aforementioned overlay and decklist over the stream. The deck list can be unpinned by clicking the circle in the top right. It will then automatically hide whenever the mouse leaves the stream or is held still.
 
 The extension's source code is available at https://github.com/HearthSim/twitch-hdt-frontend.
 ```
