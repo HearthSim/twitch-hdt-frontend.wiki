@@ -15,4 +15,4 @@
 - [x] Deck list pin/unpinning
 - [x] Deck list animations
 - [x] Deck depth tooltip
-- [ ] Deck list movable by viewers
+- [x] Deck list movable by viewers
