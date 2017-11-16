@@ -11,7 +11,7 @@
 - [ ] Advanced deck list settings (rarity, hide created cards)
 - [ ] Graphical tooltip for deck depth
 
-# 0.1 (October 2017)
+# 0.1 (October/November 2017)
 - [x] Deck list pin/unpinning
 - [x] Deck list animations
 - [x] Deck depth tooltip
