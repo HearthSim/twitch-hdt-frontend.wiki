@@ -4,10 +4,10 @@
 
 # 0.2 (November 2017)
 - [ ] Improved HSReplay.net branding
-- [ ] Changelog visible for Streamers in Dashboard
 - [ ] Internals: Reworked configuration manager
 - [ ] Exact deck list positioning by streamer
 - [ ] Streamer-controlled game board offset
+- [ ] Changelog visible for Streamers in Dashboard
 - [ ] Advanced deck list settings (rarity, hide created cards)
 - [ ] Graphical tooltip for deck depth
 
