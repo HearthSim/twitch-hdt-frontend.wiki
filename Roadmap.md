@@ -1,3 +1,5 @@
+- [x] Feature already available in [`master`](https://github.com/HearthSim/twitch-hdt-frontend/tree/master)
+
 # Future
 - Current health/damage/silence rendered in card tooltip
 - Graphical tooltip for deck depth
@@ -7,8 +9,9 @@
 # 0.2 (December 2017)
 - [x] Improved HSReplay.net branding
 - [x] Streamer-controlled game board offset
-- [ ] Exact deck list positioning by streamer
+- [ ] Streamer-controller decklist positioning
 - [ ] Show card statistics from HSReplay.net
+- [ ] Promote stream on [Decks page](https://hsreplay.net/decks/) over at HSReplay.net
 
 # 0.1 (November 2017)
 - [x] Deck list pin/unpinning
