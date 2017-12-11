@@ -14,7 +14,7 @@
 - [ ] Promote stream on [Decks page](https://hsreplay.net/decks/) over at HSReplay.net
 
 # 0.1 (November 2017)
-- [x] Deck list pin/unpinning
-- [x] Deck list animations
+- [x] Decklist pin/unpinning
+- [x] Decklist animations
 - [x] Deck depth tooltip
-- [x] Deck list movable by viewers
+- [x] Decklist movable by viewers
