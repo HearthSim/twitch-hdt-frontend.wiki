@@ -11,5 +11,5 @@ Once a game is running, the extension listens for PubSub messages from the EBS. 
 
 The demo data will periodically switch to the Battlegrounds mode, in which the deck list is replaced with a popup at the top of the screen showing the odds of the currently running (simulated) game. The viewer can modify it's behaviour on the left hand side, although that requires EBS interaction that is not modeled during review.
 
-The extension's source code is available at https://github.com/HearthSim/hdt-twitch-extension.
+The extension's source code is available at https://github.com/HearthSim/twitch-hdt-frontend.
 ```
